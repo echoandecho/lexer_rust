@@ -1,0 +1,9 @@
+# include < iostream >
+int main ( )
+{
+      double _x = 2+10i ;
+      float a = 0.111e+1 ;
+      if ( a > b ) a ++ ;
+      11 ;
+      return 0 ;
+}
